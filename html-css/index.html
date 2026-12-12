@@ -221,7 +221,7 @@
         </div>
       </section>
 
-      <section class="a-propos" id="a-propos">
+      < class="a-propos" id="a-propos">
         <div class="a-propos-texte">
           <h2>À propos de Klivio</h2>
           
@@ -232,11 +232,24 @@
         <div class="a-propos-logo">
             <img src="images/logo.png" alt="Logo Klivio">
         </div>
-      </section>
 
-      <section class="contact">
-        <h2>Nous contacter</h2>
-      </section>
+
+            <h2>Nous contacter</h2>
+            <form>
+                <div class="contact-ligne">
+                    <label for="nom">Nom</label>
+                    <input type="text" id="nom" name="nom" placeholder="Nom" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Email" required>
+                </div>
+
+                <label for="message">Votre message</label>
+                <textarea id="message" name="message" placeholder="Votre message" rows="6" required></textarea>
+
+                <button type="submit">Envoyer</button>
+            </form>
+        </section>
     </main>
 
     <footer>
