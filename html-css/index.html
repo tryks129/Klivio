@@ -25,15 +25,16 @@
       <nav>
         <a href="#formations">Les formations</a>
       </nav>
-      <form>
-        <label for="recherche">Rechercher une formation</label>
-        <input type="search" id="recherche" placeholder="Rechercher" />
-        <button type="submit" aria-label="Lancer la recherche"></button>
-      </form>
-
-      <div>
-        <a href="#">Connexion</a>
-        <a href="#">Inscription</a>
+      <form class="recherche">
+        <label for="recherche" class="sr-only">Rechercher une formation</label>
+        <input type="search" id="recherche" placeholder="Rechercher">
+        <button type="submit" aria-label="Lancer la recherche">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        </button>
+    </form>
+    <div class="header-boutons">
+        <a href="#" class="bouton bouton-blanc">Connexion</a>
+        <a href="#" class="bouton bouton-degrade">Inscription</a>
       </div>
     </header>
 
