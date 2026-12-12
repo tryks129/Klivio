@@ -221,39 +221,101 @@
         </div>
       </section>
 
-      < class="a-propos" id="a-propos">
+      <section class="a-propos" id="a-propos">
         <div class="a-propos-texte">
           <h2>À propos de Klivio</h2>
-          
-           <p>Chez Klivio, nous défendons des valeurs fondamentales qui définissent notre approche éducative. Nous nous engageons à assurer une rémunération équitable pour les créateurs de contenu, reconnaissant la qualité de leur travail.</p>
-           <p>Favorisant l'autonomie d'apprentissage, notre plateforme offre la flexibilité nécessaire pour explorer divers sujets. La transparence est au cœur de notre démarche, garantissant une clarté totale sur les formations que les instructeurs proposent. Ensemble, ces valeurs forment le socle d'une éducation enrichissante et équitable, guidant notre mission d'offrir des opportunités d'apprentissage de qualité.</p>
-          
+
+          <p>
+            Chez Klivio, nous défendons des valeurs fondamentales qui
+            définissent notre approche éducative. Nous nous engageons à assurer
+            une rémunération équitable pour les créateurs de contenu,
+            reconnaissant la qualité de leur travail.
+          </p>
+          <p>
+            Favorisant l'autonomie d'apprentissage, notre plateforme offre la
+            flexibilité nécessaire pour explorer divers sujets. La transparence
+            est au cœur de notre démarche, garantissant une clarté totale sur
+            les formations que les instructeurs proposent. Ensemble, ces valeurs
+            forment le socle d'une éducation enrichissante et équitable, guidant
+            notre mission d'offrir des opportunités d'apprentissage de qualité.
+          </p>
         </div>
         <div class="a-propos-logo">
-            <img src="images/logo.png" alt="Logo Klivio">
+          <img src="images/logo.png" alt="Logo Klivio" />
         </div>
+      </section>
 
+      <section class="contact">
+        <h2>Nous contacter</h2>
+        <form>
+          <div class="contact-ligne">
+            <label for="nom">Nom</label>
+            <input type="text" id="nom" name="nom" placeholder="Nom" required />
 
-            <h2>Nous contacter</h2>
-            <form>
-                <div class="contact-ligne">
-                    <label for="nom">Nom</label>
-                    <input type="text" id="nom" name="nom" placeholder="Nom" required>
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Email"
+              required
+            />
+          </div>
 
-                    <label for="email">Email</label>
-                    <input type="email" id="email" name="email" placeholder="Email" required>
-                </div>
+          <label for="message">Votre message</label>
+          <textarea
+            id="message"
+            name="message"
+            placeholder="Votre message"
+            rows="6"
+            required
+          ></textarea>
 
-                <label for="message">Votre message</label>
-                <textarea id="message" name="message" placeholder="Votre message" rows="6" required></textarea>
-
-                <button type="submit">Envoyer</button>
-            </form>
-        </section>
+          <button type="submit">Envoyer</button>
+        </form>
+      </section>
     </main>
 
     <footer>
-      <!-- logo, liens, coordonnées, réseaux -->
+      <div class="footer-haut">
+        <img src="images/logo.png" alt="Logo Klivio">
+        <nav aria-label="Liens légaux">
+            <h2>Mentions légales</h2>
+
+            <ul>
+                <li><a href="#">CGU</a></li>
+                <li><a href="#">CGV</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="footer-coordonnees">
+            <h2>Coordonnées</h2>
+            <address>
+                <p>1 place République, 75003 Paris</p>
+                <p><a href="tel:+33102030405">01.02.03.04.05</a></p>
+                <p><a href="mailto:contact@kilivio.fr">contact@kilivio.fr</a></p>
+
+            </address>
+        </div>
+
+        <div class="footer-boutons">
+            <a href="#">Connexion</a>
+            <a href="#">Inscription</a>
+        </div>
+      </div>
+
+      <div class="footer-bas">
+        <p>© Klivio - 2025</p>
+        <div class="reseaux">
+                <p>Suivez-nous</p>
+                <a href="#">Facebook</a>
+                <a href="#">X</a>
+                <a href="#">Instagram</a>
+                <a href="#">LinkedIn</a>
+        </div>
+      </div>
     </footer>
   </body>
 </html>
