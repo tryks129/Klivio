@@ -1,114 +1,209 @@
-<!DOCTYPE html>
+<!doctype html>
 
 <html lang="fr">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Klivio - Formations en ligne de développement personnel</title>
-    <meta name="description" content="Klivio, la plateforme de formations en ligne pour progresser en développement personnel : prise de parole, gestion du stress, leadership">
-    <link rel="stylesheet" href="css/style.css">
-</head>
+    <meta
+      name="description"
+      content="Klivio, la plateforme de formations en ligne pour progresser en développement personnel : prise de parole, gestion du stress, leadership"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
 
-
-<body>
+  <body>
     <header>
-        <a href="#">
-            <img src="images/logo.png" alt="Klivio - Accueil">
-        </a>
-        <nav>
-            <a href="#formations">Les formations</a>
-        </nav>
-        <form>
-            <label for="recherche">Rechercher une formation</label>
-            <input type="search" id="recherche" placeholder="Rechercher">
-            <button type="submit" aria-label="Lancer la recherche"></button>
+      <a href="#">
+        <img src="images/logo.png" alt="Klivio - Accueil" />
+      </a>
+      <nav>
+        <a href="#formations">Les formations</a>
+      </nav>
+      <form>
+        <label for="recherche">Rechercher une formation</label>
+        <input type="search" id="recherche" placeholder="Rechercher" />
+        <button type="submit" aria-label="Lancer la recherche"></button>
+      </form>
 
-        </form>
-
-        <div>
-            <a href="#">Connexion</a>
-            <a href="#">Inscription</a>
-        </div>
-        
+      <div>
+        <a href="#">Connexion</a>
+        <a href="#">Inscription</a>
+      </div>
     </header>
 
     <main>
-        <section class="hero">
-            <h1>Klivio, l'allié de votre progression</h1>
-            <p>Les meilleures formations sur le développement personnel</p>
-            <a href="#a-propos">En savoir plus</a>
-        </section>
+      <section class="hero">
+        <h1>Klivio, l'allié de votre progression</h1>
+        <p>Les meilleures formations sur le développement personnel</p>
+        <a href="#a-propos">En savoir plus</a>
+      </section>
 
-        <section class="formations" id="formations">
-            <h2>Les formations populaires</h2>
-            <div class="cartes">
-                <article class="carte">
-                    <img src="images/img-course.png" alt="Formation Parler en public">
-                    <p class="prix">15,99 € <del>60 €</del></p>
-                    <h3>Parler en public</h3>
-                    <p class="formateur">Sonia Lefèvre | Coach prise de parole</p>
-                    <p class="note">Note : 5 sur 5</p>
-                    <p>Gagnez en aisance et captez votre auditoire</p>
-                </article>
+      <section class="formations" id="formations">
+        <h2>Les formations populaires</h2>
+        <div class="cartes">
+          <article class="carte">
+            <img src="images/img-course.png" alt="Formation Parler en public" />
+            <p class="prix">15,99 € <del>60 €</del></p>
+            <h3>Parler en public</h3>
+            <p class="formateur">Sonia Lefèvre | Coach prise de parole</p>
+            <p class="note">Note : 5 sur 5</p>
+            <p>Gagnez en aisance et captez votre auditoire</p>
+          </article>
 
-                <article class="carte">
-                    <img src="images/img-course.png" alt="Formation Gérer le stress">
-                    <p class="prix">15,99 € <del>60 €</del></p>
-                    <h3>Gérer le stress</h3>
-                    <p class="formateur">Lucie Garnier | Formateur</p>
-                    <p class="note">Note : 5 sur 5</p>
-                    <p>Apprenez a rester serein face aux defis</p>
-                </article>
+          <article class="carte">
+            <img src="images/img-course.png" alt="Formation Gérer le stress" />
+            <p class="prix">15,99 € <del>60 €</del></p>
+            <h3>Gérer le stress</h3>
+            <p class="formateur">Lucie Garnier | Formateur</p>
+            <p class="note">Note : 5 sur 5</p>
+            <p>Apprenez a rester serein face aux defis</p>
+          </article>
 
-                <article class="carte">
-                    <img src="images/img-course.png" alt="Formation Travailler en équipe">
-                    <p class="prix">15,99 € <del>60 €</del></p>
-                    <h3>Travailler en équipe</h3>
-                    <p class="formateur">David Moreau | Expert</p>
-                    <p class="note">Note : 5 sur 5</p>
-                    <p>Collaborez efficacement, meme a distance</p>
-                </article>
+          <article class="carte">
+            <img
+              src="images/img-course.png"
+              alt="Formation Travailler en équipe"
+            />
+            <p class="prix">15,99 € <del>60 €</del></p>
+            <h3>Travailler en équipe</h3>
+            <p class="formateur">David Moreau | Expert</p>
+            <p class="note">Note : 5 sur 5</p>
+            <p>Collaborez efficacement, meme a distance</p>
+          </article>
 
-                <article class="carte">
-                    <img src="images/img-course.png" alt="Formation Gérer son temps">
-                    <p class="prix">15,99 € <del>60 €</del></p>
-                    <h3>Gérer son temps</h3>
-                    <p class="formateur">Claire Dumas | Coach organisation</p>
-                    <p class="note">Note : 5 sur 5</p>
-                    <p>Optimisez vos journez et gagnez en efficacité</p>
-                </article>
-            </div>
-            <a href="#" class="bouton">Voir plus de formation</a>
+          <article class="carte">
+            <img src="images/img-course.png" alt="Formation Gérer son temps" />
+            <p class="prix">15,99 € <del>60 €</del></p>
+            <h3>Gérer son temps</h3>
+            <p class="formateur">Claire Dumas | Coach organisation</p>
+            <p class="note">Note : 5 sur 5</p>
+            <p>Optimisez vos journez et gagnez en efficacité</p>
+          </article>
+        </div>
+        <a href="#" class="bouton">Voir plus de formation</a>
+      </section>
 
-        </section>
+      <section class="formations formations-recentes">
+        <h2>Les formations récentes</h2>
 
-        <section class="formations formations-recentes">
-            <h2>Les formations récentes</h2>
-        </section>
+        <div class="cartes">
+          <article class="carte">
+            <img
+              src="images/img-course.png"
+              alt="formation Mieux communiquer"
+            />
+            <p class="prix">15,99 € <del>60 €</del></p>
+            <h3>Mieux communiquer</h3>
+            <p class="formateur">Julien Martel | Coach en comm</p>
+            <p class="note">Note : 5 sur 5</p>
+            <p>Améliorez vos échanges et votre impact relationnel</p>
+          </article>
 
-        <section class="avis">
-            <h2>Avis clients</h2>
-        </section>
+          <article class="carte">
+            <img
+              src="images/img-course.png"
+              alt="formation Maitriser ses émotions"
+            />
+            <p class="prix">15,99 € <del>60 €</del></p>
+            <h3>Maistriser c'est émotions</h3>
+            <p class="formateur">Amel Benali | Psy du travail</p>
+            <p class="note">Note : 5 sur 5</p>
+            <p>Analysez, décidez et trouvez des solutions durables</p>
+          </article>
 
-        <section class="avantages">
-            <h2>Les avantages Klivio</h2>
-        </section>
+          <article class="carte">
+            <img
+              src="images/img-course.png"
+              alt="formation Résoudre les problèmes"
+            />
+            <p class="prix">15,99 € <del>60 €</del></p>
+            <h3>Résoudre les problèmes</h3>
+            <p class="formateur">Thomas Rivière | Expert</p>
+            <p class="note">Note : 4 sur 5</p>
+            <p>Analysez, décide et trouvez des solutions durables</p>
+          </article>
 
-        <section class="devenir-auteur">
-            <h2>Créez vos formations avec Klivio</h2>
-        </section>
+          <article class="carte">
+            <img
+              src="images/img-course.png"
+              alt="formation Leadership positif"
+            />
+            <p class="prix">15,99 € <del>60 €</del></p>
+            <h3>Leadership positif</h3>
+            <p class="formateur">Marc Nguyen | Consultant</p>
+            <p class="note">Note : 4 sur 5</p>
+            <p>Inspirez, motivez et fédérez votre équipe</p>
+          </article>
+        </div>
 
-        <section class="a-propos" id="a-propos">
-            <h2>À propos de Klivio</h2>
-        </section>
+        <a href="#" class="bouton">Voir plus de formations</a>
+      </section>
 
-        <section class="contact">
-            <h2>Nous contacter</h2>
-        </section>
+      <section class="avis">
+        <h2>Avis clients</h2>
+        <div class="temoignages">
+          <article class="temoignage">
+            <img src="images/juliette.png" alt="Photo de juliette" />
+            <h3>Juliette</h3>
+            <p class="note">Note : 5 sur 5</p>
+            <blockquote>
+              <p>
+                J'ai trouvé le parcours très bien stucturé : vidéos courtes,
+                quizzes pertinents et projets pratiques qui m'ont permis
+                d'appliquer immédiatement les notions. L'interface est claire et
+                la progression est motivante - parfait pour ce former en
+                autonomie.
+              </p>
+            </blockquote>
+          </article>
+
+          <article class="temoignage">
+            <img src="images/camille.png" alt="Photo de Camille" />
+            <h3>Camille</h3>
+            <p class="note">Note : 5 sur 5</p>
+            <blockquote>
+              <p>
+                Bon équilibre entre théorie et pratique. les chapitres sont
+                détaillés, et le support et les correstions automatiques ont
+                vraiment aidé Idéal pour démarrer et progresser rapidement
+              </p>
+            </blockquote>
+          </article>
+        </div>
+      </section>
+
+      <section class="avantages">
+        <div class="avantages-texte">
+        <h2>Les avantages Klivio</h2>
+
+        <ul>
+            <li>Suivi de sa progression</li>
+            <li>Exercice et QCM pour la mise en pratique</li>
+            <li>Possibilité de télécharger/imprimer les formations</li>
+            <li>Contenu qualitatif et vérifié</li>
+            <li>Suivi en autonomie, 24h/24, 7j/7</li>
+            <li>Espace d'échanges dédiés pour poser ses questions sur les formations</li>
+        </ul>
+        </div>
+        <img src="images/avantages.png" alt="Une femme souriante qui suit une formation sur son ordinateur portable">
+      </section>
+
+      <section class="devenir-auteur">
+        <h2>Créez vos formations avec Klivio</h2>
+      </section>
+
+      <section class="a-propos" id="a-propos">
+        <h2>À propos de Klivio</h2>
+      </section>
+
+      <section class="contact">
+        <h2>Nous contacter</h2>
+      </section>
     </main>
 
     <footer>
-        <!-- logo, liens, coordonnées, réseaux -->
+      <!-- logo, liens, coordonnées, réseaux -->
     </footer>
-</body>
+  </body>
+</html>
