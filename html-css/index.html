@@ -10,16 +10,22 @@
       content="Klivio, la plateforme de formations en ligne pour progresser en développement personnel : prise de parole, gestion du stress, leadership"
     />
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
     <link rel="stylesheet" href="css/style.css" />
   </head>
 
   <body>
     <header>
-      <a href="#">
+      <a href="#" class="hero">
         <img src="images/logo.png" alt="Klivio - Accueil" />
       </a>
       <nav>
@@ -27,12 +33,12 @@
       </nav>
       <form class="recherche">
         <label for="recherche" class="sr-only">Rechercher une formation</label>
-        <input type="search" id="recherche" placeholder="Rechercher">
+        <input type="search" id="recherche" placeholder="Rechercher" />
         <button type="submit" aria-label="Lancer la recherche">
-            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
         </button>
-    </form>
-    <div class="header-boutons">
+      </form>
+      <div class="header-boutons">
         <a href="#" class="bouton bouton-blanc">Connexion</a>
         <a href="#" class="bouton bouton-degrade">Inscription</a>
       </div>
@@ -42,9 +48,8 @@
       <section class="hero">
         <h1>Klivio, l'allié de votre progression</h1>
         <p>Les meilleures formations sur le développement personnel</p>
-        <a href="#a-propos">En savoir plus</a>
+        <a href="#a-propos" class="bouton bouton-blanc">En savoir plus</a>
       </section>
-
       <section class="formations" id="formations">
         <h2>Les formations populaires</h2>
         <div class="cartes">
@@ -53,7 +58,14 @@
             <p class="prix">15,99 € <del>60 €</del></p>
             <h3>Parler en public</h3>
             <p class="formateur">Sonia Lefèvre | Coach prise de parole</p>
-            <p class="note">Note : 5 sur 5</p>
+            <p class="note">
+              <span class="sr-only">Note : 5 sur 5</span>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </p>
             <p>Gagnez en aisance et captez votre auditoire</p>
           </article>
 
@@ -62,7 +74,14 @@
             <p class="prix">15,99 € <del>60 €</del></p>
             <h3>Gérer le stress</h3>
             <p class="formateur">Lucie Garnier | Formateur</p>
-            <p class="note">Note : 5 sur 5</p>
+            <p class="note">
+              <span class="sr-only">Note : 5 sur 5</span>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </p>
             <p>Apprenez a rester serein face aux defis</p>
           </article>
 
@@ -74,7 +93,14 @@
             <p class="prix">15,99 € <del>60 €</del></p>
             <h3>Travailler en équipe</h3>
             <p class="formateur">David Moreau | Expert</p>
-            <p class="note">Note : 5 sur 5</p>
+            <p class="note">
+              <span class="sr-only">Note : 5 sur 5</span>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </p>
             <p>Collaborez efficacement, meme a distance</p>
           </article>
 
@@ -83,7 +109,14 @@
             <p class="prix">15,99 € <del>60 €</del></p>
             <h3>Gérer son temps</h3>
             <p class="formateur">Claire Dumas | Coach organisation</p>
-            <p class="note">Note : 5 sur 5</p>
+            <p class="note">
+              <span class="sr-only">Note : 5 sur 5</span>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </p>
             <p>Optimisez vos journez et gagnez en efficacité</p>
           </article>
         </div>
@@ -102,7 +135,14 @@
             <p class="prix">15,99 € <del>60 €</del></p>
             <h3>Mieux communiquer</h3>
             <p class="formateur">Julien Martel | Coach en comm</p>
-            <p class="note">Note : 5 sur 5</p>
+            <p class="note">
+              <span class="sr-only">Note : 5 sur 5</span>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </p>
             <p>Améliorez vos échanges et votre impact relationnel</p>
           </article>
 
@@ -114,7 +154,14 @@
             <p class="prix">15,99 € <del>60 €</del></p>
             <h3>Maistriser c'est émotions</h3>
             <p class="formateur">Amel Benali | Psy du travail</p>
-            <p class="note">Note : 5 sur 5</p>
+            <p class="note">
+              <span class="sr-only">Note : 5 sur 5</span>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </p>
             <p>Analysez, décidez et trouvez des solutions durables</p>
           </article>
 
@@ -126,7 +173,14 @@
             <p class="prix">15,99 € <del>60 €</del></p>
             <h3>Résoudre les problèmes</h3>
             <p class="formateur">Thomas Rivière | Expert</p>
-            <p class="note">Note : 4 sur 5</p>
+            <p class="note">
+              <span class="sr-only">Note : 4 sur 5</span>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star etoile-vide" aria-hidden="true"></i>
+            </p>
             <p>Analysez, décide et trouvez des solutions durables</p>
           </article>
 
@@ -138,7 +192,14 @@
             <p class="prix">15,99 € <del>60 €</del></p>
             <h3>Leadership positif</h3>
             <p class="formateur">Marc Nguyen | Consultant</p>
-            <p class="note">Note : 4 sur 5</p>
+            <p class="note">
+              <span class="sr-only">Note : 4 sur 5</span>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star etoile-vide" aria-hidden="true"></i>
+            </p>
             <p>Inspirez, motivez et fédérez votre équipe</p>
           </article>
         </div>
@@ -152,7 +213,14 @@
           <article class="temoignage">
             <img src="images/juliette.png" alt="Photo de juliette" />
             <h3>Juliette</h3>
-            <p class="note">Note : 5 sur 5</p>
+            <p class="note">
+              <span class="sr-only">Note : 5 sur 5</span>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </p>
             <blockquote>
               <p>
                 J'ai trouvé le parcours très bien stucturé : vidéos courtes,
@@ -167,7 +235,14 @@
           <article class="temoignage">
             <img src="images/camille.png" alt="Photo de Camille" />
             <h3>Camille</h3>
-            <p class="note">Note : 5 sur 5</p>
+            <p class="note">
+              <span class="sr-only">Note : 5 sur 5</span>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </p>
             <blockquote>
               <p>
                 Bon équilibre entre théorie et pratique. les chapitres sont
