@@ -1,4 +1,3 @@
-/* Couleurs */
 :root {
   --bleu-fonce: #152237;
   --vert: #44dd8a;
@@ -6,14 +5,12 @@
   --blanc: #ffffff;
 }
 
-/* Remise à zéro */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-/* Base */
 body {
   font-family: "Montserrat", sans-serif;
   color: var(--bleu-fonce);
@@ -34,7 +31,6 @@ ul {
   list-style: none;
 }
 
-/* utilitaires */
 .sr-only {
   position: absolute;
   width: 1px;
@@ -46,9 +42,9 @@ ul {
 
 .bouton {
   display: inline-block;
-  padding: 8px 26px;
-  border: 5px;
-  font-size: 0.9px;
+  padding: 8px 20px;
+  border-radius: 5px;
+  font-size: 0.9rem;
   font-weight: 500;
 }
 
@@ -62,14 +58,13 @@ ul {
   color: var(--bleu-fonce);
 }
 
-/* header */
-
 header {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 30px;
-  background-color: var(--blanc);
+  background-color: var(--bleu-fonce);
+  color: var(--blanc);
   padding: 15px 6%;
 }
 
@@ -109,4 +104,114 @@ header {
 .header-boutons {
   display: flex;
   gap: 10px;
+}
+
+section {
+  padding: 60px 6%;
+}
+
+h2 {
+  font-size: 1.8rem;
+  font-weight: 900;
+  margin-bottom: 40px;
+}
+
+.hero {
+  background-image: url("../images/bg-header.png");
+  background-size: cover;
+  background-position: center;
+  min-height: 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2.6rem;
+  font-weight: 900;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-transform: uppercase;
+}
+
+.cartes {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.carte {
+  display: flex;
+  flex-direction: column;
+}
+
+.carte img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.carte .prix {
+  align-self: flex-end;
+  margin: -15px 10px 10px 0;
+  padding: 2px 12px;
+  border-radius: 20px;
+  background-color: var(--bleu-fonce);
+  color: var(--blanc);
+  font-weight: 700;
+}
+
+.prix del {
+  font-size: 0.7rem;
+  font-weight: 400;
+}
+
+.carte h3,
+.carte p {
+  padding: 0 10px;
+}
+
+.carte h3 {
+  font-size: 1.2rem;
+}
+
+.formateur,
+.carte p:last-child {
+  font-size: 0.85rem;
+}
+
+.note {
+  color: #ffc107;
+  margin: 5px 0;
+}
+
+.etoile-vide {
+  opacity: 0.3;
+}
+
+.formations .bouton {
+  display: block;
+  width: fit-content;
+  margin: 40px auto 0;
+  background-color: var(--bleu-fonce);
+  color: var(--blanc);
+}
+
+.formations-recentes {
+  background-color: var(--bleu-fonce);
+  color: var(--blanc);
+}
+
+.formations-recentes .carte .prix,
+.formations-recentes .bouton {
+  background-color: var(--blanc);
+  color: var(--bleu-fonce);
 }
