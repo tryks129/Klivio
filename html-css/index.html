@@ -25,22 +25,36 @@
 
   <body>
     <header>
-      <a href="#" class="hero">
+      <a href="#" class="logo">
         <img src="images/logo.png" alt="Klivio - Accueil" />
       </a>
-      <nav>
-        <a href="#formations">Les formations</a>
-      </nav>
-      <form class="recherche">
-        <label for="recherche" class="sr-only">Rechercher une formation</label>
-        <input type="search" id="recherche" placeholder="Rechercher" />
-        <button type="submit" aria-label="Lancer la recherche">
-          <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
-        </button>
-      </form>
-      <div class="header-boutons">
-        <a href="#" class="bouton bouton-blanc">Connexion</a>
-        <a href="#" class="bouton bouton-degrade">Inscription</a>
+
+      <button
+        class="burger"
+        aria-label="Ouvrir le menu"
+        aria-expanded="false"
+        aria-controls="menu"
+      >
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+
+      <div class="menu" id="menu">
+        <nav>
+          <a href="#formations">Les formations</a>
+        </nav>
+        <form class="recherche">
+          <label for="recherche" class="sr-only"
+            >Rechercher une formation</label
+          >
+          <input type="search" id="recherche" placeholder="Rechercher" />
+          <button type="submit" aria-label="Lancer la recherche">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+          </button>
+        </form>
+        <div class="header-boutons">
+          <a href="#" class="bouton bouton-blanc">Connexion</a>
+          <a href="#" class="bouton bouton-degrade">Inscription</a>
+        </div>
       </div>
     </header>
 
@@ -431,5 +445,7 @@
         </div>
       </div>
     </footer>
+
+    <script src="js/script.js"></script>
   </body>
 </html>
