@@ -215,3 +215,233 @@ h2 {
   background-color: var(--blanc);
   color: var(--bleu-fonce);
 }
+
+
+.avis h2 {
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.temoignages {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.temoignage img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.temoignage blockquote {
+  font-size: 0.85rem;
+  margin-top: 10px;
+}
+
+/* Avantages + Créez vos formations */
+.avantages,
+.devenir-auteur {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.avantages-texte,
+.devenir-auteur-texte,
+.avantages img,
+.devenir-auteur img {
+  flex: 1;
+  min-width: 0;
+}
+
+.avantages h2,
+.devenir-auteur h2 {
+  text-transform: uppercase;
+}
+
+.avantages li,
+.devenir-auteur li {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 12px;
+}
+
+.avantages li i,
+.devenir-auteur li i {
+  width: 20px;
+  margin-top: 5px;
+}
+
+.avantages {
+  background-color: var(--gris-clair);
+}
+
+.avantages li i {
+  color: var(--vert);
+}
+
+.devenir-auteur {
+  background-color: var(--vert);
+}
+
+
+/* À propos */
+.a-propos {
+  display: flex;
+  padding: 0;
+}
+
+.a-propos-texte {
+  flex: 1;
+  background-color: var(--gris-clair);
+  padding: 80px 6%;
+}
+
+.a-propos-texte h2 {
+  text-transform: uppercase;
+}
+
+.a-propos-texte p {
+  font-size: 0.95rem;
+  margin-bottom: 15px;
+}
+
+.a-propos-logo {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--bleu-fonce);
+  padding: 60px;
+}
+
+.a-propos-logo img {
+  width: 300px;
+}
+
+
+.contact h2 {
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.contact h2::after {
+  content: "";
+  display: block;
+  width: 240px;
+  height: 2px;
+  margin: 20px auto 0;
+  background-color: var(--vert);
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  max-width: 930px;
+  margin: 0 auto;
+}
+
+.contact-ligne {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+}
+
+.contact input,
+.contact textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: none;
+  background-color: var(--bleu-fonce);
+  color: var(--blanc);
+  font-family: inherit;
+  font-size: 0.9rem;
+}
+
+.contact input::placeholder,
+.contact textarea::placeholder {
+  color: var(--blanc);
+}
+
+.contact button {
+  align-self: center;
+  width: 245px;
+  padding: 8px;
+  border: none;
+  border-radius: 5px;
+  background-color: var(--vert);
+  color: var(--bleu-fonce);
+  font-family: inherit;
+  cursor: pointer;
+}
+
+
+footer {
+  background-color: var(--bleu-fonce);
+  color: var(--blanc);
+  font-size: 0.85rem;
+  padding: 50px 6% 30px;
+  border-top: 15px solid;
+  border-image: linear-gradient(90deg, var(--vert), #2b8ff0) 1;
+}
+
+.footer-haut {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid var(--vert);
+}
+
+.footer-haut > img {
+  width: 170px;
+}
+
+footer h2 {
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+}
+
+footer li,
+address p {
+  margin-bottom: 5px;
+}
+
+address {
+  font-style: normal;
+}
+
+address p {
+  display: flex;
+  gap: 10px;
+}
+
+.footer-boutons {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-bas {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 20px;
+}
+
+.reseaux {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.reseaux a {
+  font-size: 1.5rem;
+}
