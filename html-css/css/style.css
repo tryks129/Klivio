@@ -106,6 +106,23 @@ header {
   gap: 10px;
 }
 
+.menu {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.burger {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--blanc);
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
 section {
   padding: 60px 6%;
 }
@@ -117,7 +134,7 @@ h2 {
 }
 
 .hero {
-  background-image: url("../images/bg-header.png");
+  background-image: url("../images/bg-header.webp");
   background-size: cover;
   background-position: center;
   min-height: 450px;
@@ -444,4 +461,109 @@ address p {
 
 .reseaux a {
   font-size: 1.5rem;
+}
+
+
+@media (max-width: 1024px) {
+  .cartes {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+
+@media (max-width: 768px) {
+  
+    
+  header {
+    flex-wrap: wrap;
+  }
+
+  .burger {
+    display: block;
+  }
+
+  .menu {
+    display: none;
+    flex-basis: 100%;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 15px;
+    padding-top: 15px;
+  }
+
+  .menu.ouvert {
+    display: flex;
+  }
+
+  .recherche {
+    max-width: none;
+  }
+
+  .header-boutons {
+    justify-content: center;
+  }
+
+ 
+  h2 {
+    text-align: center;
+    font-size: 1.6rem;
+  }
+
+  
+  .hero {
+    min-height: 320px;
+  }
+
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+
+  
+  .cartes,
+  .temoignages,
+  .contact-ligne {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-ligne {
+    gap: 20px;
+  }
+
+  .avantages,
+  .devenir-auteur,
+  .a-propos {
+    flex-direction: column;
+  }
+
+  .avantages-texte,
+  .devenir-auteur-texte,
+  .a-propos-logo {
+    width: 100%;
+  }
+
+  
+  .temoignage {
+    text-align: center;
+  }
+
+  .temoignage img {
+    margin: 0 auto 10px;
+  }
+
+  
+  .contact button {
+    width: 100%;
+  }
+
+
+  .footer-haut,
+  .footer-bas {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  address p {
+    justify-content: center;
+  }
 }
