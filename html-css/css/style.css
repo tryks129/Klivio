@@ -134,7 +134,9 @@ h2 {
 }
 
 .hero {
-  background-image: url("../images/bg-header.webp");
+    background-image:
+    linear-gradient(90deg, rgba(68, 221, 138, 0.85), rgba(43, 181, 224, 0.85)),
+    url("../images/bg-header.webp");
   background-size: cover;
   background-position: center;
   min-height: 450px;
