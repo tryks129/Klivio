@@ -464,6 +464,21 @@ address p {
 }
 
 
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--vert);
+  outline-offset: 3px;
+}
+
+
+.bouton:hover,
+.contact button:hover {
+  opacity: 0.85;
+}
+
+
 @media (max-width: 1024px) {
   .cartes {
     grid-template-columns: repeat(2, 1fr);
